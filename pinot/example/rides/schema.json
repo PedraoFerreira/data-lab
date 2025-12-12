@@ -1,0 +1,31 @@
+{
+  "schemaName": "rides",
+  "dimensionFieldSpecs": [
+    {
+      "name": "ride_id",
+      "dataType": "INT"
+    },
+    {
+      "name": "user_id",
+      "dataType": "INT"
+    },
+    {
+      "name": "city",
+      "dataType": "STRING"
+    }
+  ],
+  "metricFieldSpecs": [
+    {
+      "name": "value",
+      "dataType": "DOUBLE"
+    }
+  ],
+  "dateTimeFieldSpecs": [
+    {
+      "name": "ts",
+      "dataType": "TIMESTAMP",
+      "format": "1:MILLISECONDS:EPOCH",
+      "granularity": "1:MILLISECONDS"
+    }
+  ]
+}
